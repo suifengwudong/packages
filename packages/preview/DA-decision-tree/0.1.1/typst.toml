@@ -1,0 +1,11 @@
+[package]
+name = "DA-decision-tree"
+version = "0.1.1"
+entrypoint = "lib.typ"
+authors = ["洪晨曦 <https://github.com/suifengwudong>"]
+license = "MIT"
+description = "Decision tree layout and rendering for Typst (CeTZ-based)"
+repository = "https://github.com/suifengwudong/DA-decision-tree"
+keywords = ["decision-tree", "cetz", "diagram"]
+categories = ["components", "visualization"]
+compiler = "0.13.0"
